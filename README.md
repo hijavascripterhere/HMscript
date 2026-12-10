@@ -4,7 +4,7 @@ simpler version of react for those more comfortable with javascript
 ## Setup
 To begin make sure your script tag contains the correct script type.
 ```html
-type="module"
+<script src="// script location" type="module"></script>
 ```
 
 Then import the necessary things
