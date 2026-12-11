@@ -7,3 +7,13 @@ export const Input = (attributes = {}) => {
     const attrString = Object.entries(attributes).map(([key, value]) => `${key}="${value}"`).join(" ");
     return `<input ${attrString}>`
 }
+
+export const create = (Element, attributes = {}, opcontent) => {
+    const newelm = document.createElement(Element)
+
+    Object.entries(attributes).forEach(([key, value]) => {
+        newelm.setAttribute(key, value)
+    })
+
+    return newelm
+}
