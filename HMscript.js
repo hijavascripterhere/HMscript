@@ -1,3 +1,9 @@
 export const CreateAttribute = (attributes = {}) => {
     return Object.entries(attributes).map(([key, value]) => `${key}="${value}"`).join(" ");
 }
+
+export const Create = (attributes = {}, element) => {
+    const newelm = document.createElement(element)
+
+    Object.assign(newelm, attributes)
+}
