@@ -13,6 +13,6 @@ export const Create = (element, attributes = {}, opcontent) => {
     return `<${element} ${attrString}>${opcontent}</${element}>`
 }
 
-export function CreateAttribute(attributes = {}) {
+export const CreateAttribute = (attributes = {}) => {
     return Object.entries(attributes).map(([key, value]) => `${key}="${value}"`).join(" ");
 }
