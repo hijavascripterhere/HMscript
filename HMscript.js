@@ -9,7 +9,7 @@ export const Input = (attributes = {}) => {
 }
 
 export const Create = (element, attributes = {}, opcontent) => {
-    const newelm = document.createElement(Element)
+    const newelm = document.createElement(element)
 
     Object.entries(attributes).forEach(([key, value]) => {
         newelm.setAttribute(key, value)
