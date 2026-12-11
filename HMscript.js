@@ -15,5 +15,9 @@ export const Create = (element, attributes = {}, opcontent) => {
         newelm.setAttribute(key, value)
     })
 
-    return newelm
+    document.container.appendChild(newelm)
+}
+
+export const addElm = (childElm, parentElm) => {
+    document.parentElm.appendChild(childElm)
 }
