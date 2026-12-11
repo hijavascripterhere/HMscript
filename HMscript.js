@@ -3,11 +3,24 @@ export const CreateAttribute = (element, attributes = {}) => {
 }
 
 export const Create = (element, content = "") => {
-    const newelm = document.createElement(element);
 
-    newelm.innerHTML = content;
+    if (typeof element !== "string") {
+        throw new Error("HMscript: Element must be a string.");
+    }
 
-    return newelm;
+    if (!element.trim()) {
+        throw new Error("HMscript: Element cannot be empty.");
+    }
+
+    if (typeof content !== "string") {
+        throw new Error("HMscript: Content must be a string.");
+    }
+
+    const newElm = document.createElement(element);
+
+    newElm.textContent = content;
+
+    return newElm;
 }
 
 export const Mount = (parent, element) => {
