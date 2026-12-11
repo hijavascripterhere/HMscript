@@ -1,11 +1,9 @@
-export const CreateAttribute = (attributes = {}) => {
-    return Object.entries(attributes).map(([key, value]) => `${key}="${value}"`).join(" ");
+export const CreateAttribute = (element, attributes = {}) => {
+    Object.assign(element, attributes)
 }
 
-export const Create = (attributes = {}, element) => {
-    const newelm = document.createElement(element)
-    Object.assign(newelm, attributes)
-    return newelm
+export const Create = (element) => {
+    return document.createElement(element)
 }
 
 export const Mount = (parent, element) => {
