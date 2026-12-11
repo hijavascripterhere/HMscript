@@ -4,7 +4,7 @@ simpler version of react for those more comfortable with javascript
 ## Setup
 To begin make sure your script tag contains the correct script type.
 ```html
-<script src="// script location" type="module"></script>
+<script src="/script/location" type="module"></script>
 ```
 
 Then import the necessary things
@@ -30,4 +30,4 @@ const body = document.getElementById("body");
 ## Basics
 lets start with the basics now that you have most things setup lets see what we can make with HMscript
 
-# TBA
+### TBA
