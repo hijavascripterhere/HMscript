@@ -4,6 +4,6 @@ export const CreateAttribute = (attributes = {}) => {
 
 export const Create = (attributes = {}, element) => {
     const newelm = document.createElement(element)
-
     Object.assign(newelm, attributes)
+    return newelm
 }
