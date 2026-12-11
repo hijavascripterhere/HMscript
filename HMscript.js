@@ -9,13 +9,8 @@ export const Input = (attributes = {}) => {
 }
 
 export const Create = (element, attributes = {}, opcontent) => {
-    const newelm = document.createElement(element)
-
-    Object.entries(attributes).forEach(([key, value]) => {
-        newelm.setAttribute(key, value)
-    })
-
-    document.container.appendChild(newelm)
+    const attrString = Object.entries(attributes).map(([key, value]) => `${key}="${value}"`).join(" ");
+    return `<${element} ${attrString}>${opcontent}</${element}>`
 }
 
 export const addElm = (childElm, parentElm) => {
