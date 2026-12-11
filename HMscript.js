@@ -8,7 +8,7 @@ export const Input = (attributes = {}) => {
     return `<input ${attrString}>`
 }
 
-export const create = (Element, attributes = {}, opcontent) => {
+export const Create = (Element, attributes = {}, opcontent) => {
     const newelm = document.createElement(Element)
 
     Object.entries(attributes).forEach(([key, value]) => {
