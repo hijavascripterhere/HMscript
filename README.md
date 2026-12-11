@@ -10,7 +10,7 @@ To begin make sure your script tag contains the correct script type.
 Then import the necessary things
 inside your .js file write 
 ```javascript
-import * as HMscript from "https://cdn.jsdelivr.net/gh/hijavascripterhere/HMscript@main/HMscript.js"
+import * as HMscript from "https://cdn.jsdelivr.net/gh/hijavascripterhere/HMscript/HMscript.js"
 ```
 
 Inside your `<body>` tag make sure it has a proper ID as it will be used as the main container by HMscript
@@ -22,7 +22,7 @@ Inside your `<body>` tag make sure it has a proper ID as it will be used as the 
 
 After that you get your body in your .js file
 ```javascript
-import * as HMscript from "https://cdn.jsdelivr.net/gh/hijavascripterhere/HMscript@main/HMscript.js"
+import * as HMscript from "https://cdn.jsdelivr.net/gh/hijavascripterhere/HMscript/HMscript.js"
 
 const body = document.getElementById("body");
 ```
