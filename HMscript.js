@@ -7,3 +7,7 @@ export const Create = (attributes = {}, element) => {
     Object.assign(newelm, attributes)
     return newelm
 }
+
+export const Mount = (parent, element) => {
+    parent.appendChild(element)
+}
