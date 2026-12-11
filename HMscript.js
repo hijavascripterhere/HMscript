@@ -13,6 +13,6 @@ export const Create = (element, attributes = {}, opcontent) => {
     return `<${element} ${attrString}>${opcontent}</${element}>`
 }
 
-export const addElm = (childElm, parentElm) => {
-    document.parentElm.appendChild(childElm)
+export const CreateAttribute = (attributes = {}) => {
+    return Object.entries(attributes).map(([key, value]) => `${key}="${value}"`).join(" ");
 }
